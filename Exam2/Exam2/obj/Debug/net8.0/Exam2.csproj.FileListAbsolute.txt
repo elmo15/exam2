@@ -1,0 +1,14 @@
+C:\Users\moham\source\repos\Exam2\Exam2\bin\Debug\net8.0\Exam2.exe
+C:\Users\moham\source\repos\Exam2\Exam2\bin\Debug\net8.0\Exam2.deps.json
+C:\Users\moham\source\repos\Exam2\Exam2\bin\Debug\net8.0\Exam2.runtimeconfig.json
+C:\Users\moham\source\repos\Exam2\Exam2\bin\Debug\net8.0\Exam2.dll
+C:\Users\moham\source\repos\Exam2\Exam2\bin\Debug\net8.0\Exam2.pdb
+C:\Users\moham\source\repos\Exam2\Exam2\obj\Debug\net8.0\Exam2.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\moham\source\repos\Exam2\Exam2\obj\Debug\net8.0\Exam2.AssemblyInfoInputs.cache
+C:\Users\moham\source\repos\Exam2\Exam2\obj\Debug\net8.0\Exam2.AssemblyInfo.cs
+C:\Users\moham\source\repos\Exam2\Exam2\obj\Debug\net8.0\Exam2.csproj.CoreCompileInputs.cache
+C:\Users\moham\source\repos\Exam2\Exam2\obj\Debug\net8.0\Exam2.dll
+C:\Users\moham\source\repos\Exam2\Exam2\obj\Debug\net8.0\refint\Exam2.dll
+C:\Users\moham\source\repos\Exam2\Exam2\obj\Debug\net8.0\Exam2.pdb
+C:\Users\moham\source\repos\Exam2\Exam2\obj\Debug\net8.0\Exam2.genruntimeconfig.cache
+C:\Users\moham\source\repos\Exam2\Exam2\obj\Debug\net8.0\ref\Exam2.dll
